@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="Página-1" id="yhD5UUIG5yj3R6d6MP6m">
+    <mxGraphModel dx="540" dy="1624.9" grid="1" gridSize="12" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1.1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-11" value="0..*" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="200" y="96" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-12" value="0..*" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBackgroundColor=none;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="326.5" y="96" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-16" value="-peliculasQueVio" style="text;strokeColor=#BAC8D3;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;shadow=1;labelBackgroundColor=none;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="200" y="60" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-18" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;PerfilDeGenero&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=24;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#BAC8D3;fontColor=#EEEEEE;fillColor=#09555B;" vertex="1" parent="1">
+          <mxGeometry x="192" y="300" width="183" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-19" value="-terror: Real&lt;div&gt;-comedia: Real&lt;/div&gt;&lt;div&gt;-scifi: Real&lt;/div&gt;&lt;div&gt;-accion: Real&lt;/div&gt;&lt;div&gt;-romance: Real&lt;/div&gt;&lt;div&gt;-suspenso: Real&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-18">
+          <mxGeometry y="24" width="183" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-18">
+          <mxGeometry y="118" width="183" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-21" value="+ method(type): type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-18">
+          <mxGeometry y="126" width="183" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-31" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="205" y="276" width="25" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-37" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="144" y="154" width="20" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-38" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="381" y="288" width="9" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-51" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;strokeColor=#0B4D6A;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="466" y="278" as="sourcePoint" />
+            <mxPoint x="466" y="278" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-39" value="1" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#EEEEEE;" vertex="1" parent="1">
+          <mxGeometry x="432" y="184" width="9" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-46" value="Diagrama conceptual contiene solo clases y atributos, no métodos&lt;div&gt;-------------------------------&lt;/div&gt;&lt;div&gt;relación -&lt;/div&gt;&lt;div&gt;conoce a -&amp;gt;&lt;/div&gt;&lt;div&gt;ej: cinefilo tiene una variables de instancia llamada &quot;peliculasQueVio&quot;, que es una colección&lt;/div&gt;&lt;div&gt;ambos se conocen&lt;/div&gt;&lt;div&gt;bidireccionales&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;align=left;horizontal=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="660" y="0.10000000000000142" width="140" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-47" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="132" y="156" as="sourcePoint" />
+            <mxPoint x="199" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-52" value="Pelicula" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#BAC8D3;fontColor=#EEEEEE;fillColor=#09555B;" vertex="1" parent="1">
+          <mxGeometry x="32" y="60" width="168" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-53" value="-titulo: String&lt;div&gt;-url: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-52">
+          <mxGeometry y="26" width="168" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-54" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-52">
+          <mxGeometry y="60" width="168" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-55" value="+ method(type): type" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-52">
+          <mxGeometry y="68" width="168" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-60" value="Cinefilo" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#BAC8D3;fontColor=#EEEEEE;fillColor=#09555B;" vertex="1" parent="1">
+          <mxGeometry x="356.5" y="60" width="207.5" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-61" value="-nombreCompleto: String&lt;div&gt;-email: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-60">
+          <mxGeometry y="26" width="207.5" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-62" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-60">
+          <mxGeometry y="72" width="207.5" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-63" value="+agregarPeliculaVista(Pelicula p)&lt;div&gt;+quitarPeliculaVista(Pelicula p)&lt;/div&gt;&lt;div&gt;+getPeliculasQueVio()&lt;/div&gt;&lt;div&gt;+&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#EEEEEE;" vertex="1" parent="HPDfoyYSUCj11Uhroqvn-60">
+          <mxGeometry y="80" width="207.5" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="HPDfoyYSUCj11Uhroqvn-64" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="96" as="targetPoint" />
+            <mxPoint x="358" y="96" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
